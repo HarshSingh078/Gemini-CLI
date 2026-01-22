@@ -1,0 +1,4 @@
+- Do not use semicolons for any Javascript/Typescript.
+- Do not use Tailwind classes in component templates.
+- Keep project dependencies minimal. 
+- Use relative imports and NOT a path alias.
